@@ -1,3 +1,5 @@
+<img width="1254" height="1254" alt="logo" src="https://github.com/user-attachments/assets/9e250e1b-2166-4b08-aa7b-d76c30702cf4" />
+
 # TudjixAI
 
 **Local Intelligence. Unlimited Possibilities.**
